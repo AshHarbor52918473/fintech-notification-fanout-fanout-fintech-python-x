@@ -1,6 +1,6 @@
 # Payment notifications with a queue handoff
 
-Infrai is the backend here, with one API key and one REST call shape for the queue handoff. This repo models a payment event, picks a visible risk action, and fan-outs audit-friendly messages to subscribers.
+Infrai is the backend here, with one API key and one REST call shape for the queue handoff. This repo models a payment event, chooses a visible risk action, and fan-outs audit-friendly messages to subscribers.
 
 ## Run the check
 
